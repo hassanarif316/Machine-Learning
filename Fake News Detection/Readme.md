@@ -108,5 +108,5 @@ The project demonstrates that transformer-based models like BERT significantly o
 
 ---
 
-## 👨‍💻 Author
+## Author
 **Hassan Arif**
