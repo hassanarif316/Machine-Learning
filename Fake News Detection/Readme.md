@@ -103,7 +103,7 @@ This project implements a Fake News Detection system using both traditional deep
 
 ---
 
-## 📌 Conclusion
+## Conclusion
 The project demonstrates that transformer-based models like BERT significantly outperform traditional deep learning approaches like LSTM in NLP tasks due to their ability to capture contextual relationships in text.
 
 ---
